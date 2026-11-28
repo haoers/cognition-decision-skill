@@ -25,30 +25,207 @@
 
 ![认知诊断与决策顾问的八类使用场景，以及从整理问题到安排验证的流程](docs/images/scenario-overview.png)
 
-| # | 适用场景 | 可以这样问 | 可以得到什么 |
-|---|---|---|---|
-| 01 | 决策困难 · 两个方案选一个 | 两个方案都可做，但只够投入一周。先做哪个，放弃另一个的代价是什么？ | 可行备选的取舍，及会改变首选的一项测试 |
-| 02 | 决策困难 · 比较报价 | 第一个报价给我留下了比较基准。已有同口径成交价，我该怎么估合理区间？ | 独立估价和核对首个报价的方法 |
-| 03 | 决策困难 · 比较两种说法 | 两份方案价格、条件完全一样，只是分别写成「保留 80%」和「减少 20%」。我的偏好为何不同？ | 等价条件核对，以及对照两种措辞的办法 |
-| 04 | 投入止损 · 避免越亏越投 | 已投工时无法收回，我还是倾向继续。现在重做决定时应该算哪些成本？ | 将可回收价值、退出成本和未来收益列入比较 |
-| 05 | 投入止损 · 继续、暂停或退出 | 我可以继续维护、暂停一个月，或把人手转到另一项目。怎样比较这三种做法？ | 可行备选、资源取舍和继续投入的门槛 |
-| 06 | 人际冲突 · 公开讨论改变意见 | 对方私下和公开表达不同，现场也有同伴施压。我该先确认什么？ | 区分观察与动机猜测，设计一次补问或单独对照 |
-| 07 | 人际冲突 · 期待影响互动 | 我预期对方会拒绝，于是没给他解释的机会。怎样看清这个互动循环？ | 区分预期、可观察的对待方式和对方反应 |
-| 08 | 团队管理 · 晋升前复核 | 候选人个人业绩好，不过新岗位主要靠带人和协调。试岗该测什么？ | 对照新岗位关键任务，定义试岗证据 |
-| 09 | 团队管理 · 拆分评价维度 | 面试者表达流畅，评审因此觉得他也擅长交付。怎么分开验证？ | 独立评价标准和对应行为证据 |
-| 10 | 团队管理 · 用记录复盘 | 项目失败后有人说早就知道。我们有启动时的预估和会议记录，怎么对照？ | 事前记录与事后判断的差异，以及可改进的决策步骤 |
-| 11 | 学习成长 · 比较反馈时点 | 同类练习用即时反馈还是延迟反馈？我想同时测当场纠错和隔天独立作答。 | 反馈时点的对照方案和两种测量口径 |
-| 12 | 学习成长 · 检查序列记忆 | 在词表回忆练习里，孩子好像更容易记住最后几项。怎样用换序和同样的延迟验证？ | 检查列表位置影响的小实验及适用范围 |
-| 13 | 商业经营 · 找到用户卡点 | 读完活动指引的人在哪一步停住？我准备观察他们能否独立完成报名。 | 从看到、理解到行动的观察步骤和记录口径 |
-| 14 | 商业经营 · 补齐缺失反馈 | 目前结果只包含主动留言的用户。我想判断是否扩大服务，应该补看哪些人？ | 识别未回应、退出和未知样本，明确统计分母 |
-| 15 | 商业经营 · 验证产品差异 | 已观察到用户在意交付速度。两个方案中，一个主打速度，另一个主打定制，先测什么？ | 把产品差异转成可观察的用户选择 |
-| 16 | 商业经营 · 按贡献排优先级 | 有每类问题的真实次数和处理工时。先解决哪类问题最可能节省时间？ | 按业务目标排序和累计贡献，不预设固定比例 |
-| 17 | 风险判断 · 用记录校准频率 | 最近一次故障印象很深，我感觉它很常见。怎样用完整记录估计？ | 对照口径、分母和实际发生率 |
-| 18 | 风险判断 · 主动验证反证 | 我看好一个方案，发现自己只保留了支持它的试验结果。什么证据会让我改判？ | 一个反证测试，及通过、暂停或换路的条件 |
-| 19 | 长期规划 · 用历史工时估期 | 三次同范围任务都超期，实际工时有记录。怎样给下一轮排期？ | 使用同类实际时长调整估期和缓冲 |
-| 20 | 长期规划 · 查临近时的偏好变化 | 时间宽松时我选长期方案，到了截止日又改选即时收益。怎样验证变化来自临近感？ | 可比较的时间安排和复盘记录，留出其他解释 |
+### 决策困难
 
-每一行都是可尝试的提问方向。候选概念取决于实际事实和证据边界，清单可用来组织验证，并帮助解释为何某个概念被采用或排除。
+<table>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/01.jpg" width="176" alt="在两个可行方案之间取舍的示意图"></td>
+    <td valign="top">
+      <strong>01. 两个方案选一个</strong><br>
+      <strong>可以这样问</strong>　两个方案都可做，但只够投入一周。先做哪个，放弃另一个的代价是什么？<br>
+      <strong>可以得到什么</strong>　可行备选的取舍，及会改变首选的一项测试
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/02.jpg" width="176" alt="把初次报价与同口径价格对照的示意图"></td>
+    <td valign="top">
+      <strong>02. 比较报价</strong><br>
+      <strong>可以这样问</strong>　第一个报价给我留下了比较基准。已有同口径成交价，我该怎么估合理区间？<br>
+      <strong>可以得到什么</strong>　独立估价和核对首个报价的方法
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/03.jpg" width="176" alt="比较同一条件下两种方案措辞的示意图"></td>
+    <td valign="top">
+      <strong>03. 比较两种说法</strong><br>
+      <strong>可以这样问</strong>　两份方案价格、条件完全一样，只是分别写成「保留 80%」和「减少 20%」。我的偏好为何不同？<br>
+      <strong>可以得到什么</strong>　等价条件核对，以及对照两种措辞的办法
+    </td>
+  </tr>
+</table>
+
+### 投入止损
+
+<table>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/04.jpg" width="176" alt="把已投入的资源和未来选择分开衡量的示意图"></td>
+    <td valign="top">
+      <strong>04. 避免越亏越投</strong><br>
+      <strong>可以这样问</strong>　已投工时无法收回，我还是倾向继续。现在重做决定时应该算哪些成本？<br>
+      <strong>可以得到什么</strong>　将可回收价值、退出成本和未来收益列入比较
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/05.jpg" width="176" alt="比较继续、暂停和退出三条路径的示意图"></td>
+    <td valign="top">
+      <strong>05. 继续、暂停或退出</strong><br>
+      <strong>可以这样问</strong>　我可以继续维护、暂停一个月，或把人手转到另一项目。怎样比较这三种做法？<br>
+      <strong>可以得到什么</strong>　可行备选、资源取舍和继续投入的门槛
+    </td>
+  </tr>
+</table>
+
+### 人际冲突
+
+<table>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/06.jpg" width="176" alt="对比公开讨论与私下交流的示意图"></td>
+    <td valign="top">
+      <strong>06. 公开讨论改变意见</strong><br>
+      <strong>可以这样问</strong>　对方私下和公开表达不同，现场也有同伴施压。我该先确认什么？<br>
+      <strong>可以得到什么</strong>　区分观察与动机猜测，设计一次补问或单独对照
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/07.jpg" width="176" alt="期待、行为和对方反应相互影响的示意图"></td>
+    <td valign="top">
+      <strong>07. 期待影响互动</strong><br>
+      <strong>可以这样问</strong>　我预期对方会拒绝，于是没给他解释的机会。怎样看清这个互动循环？<br>
+      <strong>可以得到什么</strong>　区分预期、可观察的对待方式和对方反应
+    </td>
+  </tr>
+</table>
+
+### 团队管理
+
+<table>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/08.jpg" width="176" alt="对照现有表现和新岗位任务的示意图"></td>
+    <td valign="top">
+      <strong>08. 晋升前复核</strong><br>
+      <strong>可以这样问</strong>　候选人个人业绩好，不过新岗位主要靠带人和协调。试岗该测什么？<br>
+      <strong>可以得到什么</strong>　对照新岗位关键任务，定义试岗证据
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/09.jpg" width="176" alt="用独立维度评估不同能力的示意图"></td>
+    <td valign="top">
+      <strong>09. 拆分评价维度</strong><br>
+      <strong>可以这样问</strong>　面试者表达流畅，评审因此觉得他也擅长交付。怎么分开验证？<br>
+      <strong>可以得到什么</strong>　独立评价标准和对应行为证据
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/10.jpg" width="176" alt="对照启动时记录与项目结果的示意图"></td>
+    <td valign="top">
+      <strong>10. 用记录复盘</strong><br>
+      <strong>可以这样问</strong>　项目失败后有人说早就知道。我们有启动时的预估和会议记录，怎么对照？<br>
+      <strong>可以得到什么</strong>　事前记录与事后判断的差异，以及可改进的决策步骤
+    </td>
+  </tr>
+</table>
+
+### 学习成长
+
+<table>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/11.jpg" width="176" alt="比较当场反馈和隔天作答的示意图"></td>
+    <td valign="top">
+      <strong>11. 比较反馈时点</strong><br>
+      <strong>可以这样问</strong>　同类练习用即时反馈还是延迟反馈？我想同时测当场纠错和隔天独立作答。<br>
+      <strong>可以得到什么</strong>　反馈时点的对照方案和两种测量口径
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/12.jpg" width="176" alt="调换词表顺序来观察记忆的示意图"></td>
+    <td valign="top">
+      <strong>12. 检查序列记忆</strong><br>
+      <strong>可以这样问</strong>　在词表回忆练习里，孩子好像更容易记住最后几项。怎样用换序和同样的延迟验证？<br>
+      <strong>可以得到什么</strong>　检查列表位置影响的小实验及适用范围
+    </td>
+  </tr>
+</table>
+
+### 商业经营
+
+<table>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/13.jpg" width="176" alt="观察用户在哪个报名步骤停下的示意图"></td>
+    <td valign="top">
+      <strong>13. 找到用户卡点</strong><br>
+      <strong>可以这样问</strong>　读完活动指引的人在哪一步停住？我准备观察他们能否独立完成报名。<br>
+      <strong>可以得到什么</strong>　从看到、理解到行动的观察步骤和记录口径
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/14.jpg" width="176" alt="补看反馈中未被覆盖的用户的示意图"></td>
+    <td valign="top">
+      <strong>14. 补齐缺失反馈</strong><br>
+      <strong>可以这样问</strong>　目前结果只包含主动留言的用户。我想判断是否扩大服务，应该补看哪些人？<br>
+      <strong>可以得到什么</strong>　识别未回应、退出和未知样本，明确统计分母
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/15.jpg" width="176" alt="把交付速度与定制方案放在一起试用的示意图"></td>
+    <td valign="top">
+      <strong>15. 验证产品差异</strong><br>
+      <strong>可以这样问</strong>　已观察到用户在意交付速度。两个方案中，一个主打速度，另一个主打定制，先测什么？<br>
+      <strong>可以得到什么</strong>　把产品差异转成可观察的用户选择
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/16.jpg" width="176" alt="按实际贡献对待处理事项排序的示意图"></td>
+    <td valign="top">
+      <strong>16. 按贡献排优先级</strong><br>
+      <strong>可以这样问</strong>　有每类问题的真实次数和处理工时。先解决哪类问题最可能节省时间？<br>
+      <strong>可以得到什么</strong>　按业务目标排序和累计贡献，不预设固定比例
+    </td>
+  </tr>
+</table>
+
+### 风险判断
+
+<table>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/17.jpg" width="176" alt="用故障记录和统计口径估计频率的示意图"></td>
+    <td valign="top">
+      <strong>17. 用记录校准频率</strong><br>
+      <strong>可以这样问</strong>　最近一次故障印象很深，我感觉它很常见。怎样用完整记录估计？<br>
+      <strong>可以得到什么</strong>　对照口径、分母和实际发生率
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/18.jpg" width="176" alt="检查可能改变当前判断的反证示意图"></td>
+    <td valign="top">
+      <strong>18. 主动验证反证</strong><br>
+      <strong>可以这样问</strong>　我看好一个方案，发现自己只保留了支持它的试验结果。什么证据会让我改判？<br>
+      <strong>可以得到什么</strong>　一个反证测试，及通过、暂停或换路的条件
+    </td>
+  </tr>
+</table>
+
+### 长期规划
+
+<table>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/19.jpg" width="176" alt="用历史实际用时安排下一轮工期的示意图"></td>
+    <td valign="top">
+      <strong>19. 用历史工时估期</strong><br>
+      <strong>可以这样问</strong>　三次同范围任务都超期，实际工时有记录。怎样给下一轮排期？<br>
+      <strong>可以得到什么</strong>　使用同类实际时长调整估期和缓冲
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/images/scenarios/20.jpg" width="176" alt="对比远离与临近截止日时的选择示意图"></td>
+    <td valign="top">
+      <strong>20. 查临近时的偏好变化</strong><br>
+      <strong>可以这样问</strong>　时间宽松时我选长期方案，到了截止日又改选即时收益。怎样验证变化来自临近感？<br>
+      <strong>可以得到什么</strong>　可比较的时间安排和复盘记录，留出其他解释
+    </td>
+  </tr>
+</table>
+
+每个场景都提供了一个可尝试的提问方向。候选概念取决于实际事实和证据边界，清单可用来组织验证，并帮助解释为何某个概念被采用或排除。
 
 ## 安装与使用
 

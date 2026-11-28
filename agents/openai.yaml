@@ -1,0 +1,4 @@
+interface:
+  display_name: "认知诊断与决策顾问"
+  short_description: "按场景查找认知知识条目并设计有证据和复盘条件的验证行动"
+  default_prompt: "使用 $cognition-decision-advisor 分析我的决策，区分事实与假设并提出能改变判断的小测试。"
